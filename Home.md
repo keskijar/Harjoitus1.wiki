@@ -12,7 +12,7 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* Github:Keskijar, Slack:K5701
+* Github:keskijar, Slack:keskijar
 * Versionumero 0.1
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
