@@ -14,7 +14,7 @@ Tämä on harjoitustyön etusivu
 
 * Github:Keskijar, Slack:K5701
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
 
