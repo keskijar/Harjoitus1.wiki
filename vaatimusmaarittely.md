@@ -71,6 +71,8 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
+[käyttötapausesimerkki](https://github.com/keskijar/Harjoitus1/wiki/K%C3%A4ytt%C3%B6tapauskuvaus)
+
 
 
 ![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
