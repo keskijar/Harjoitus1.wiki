@@ -40,6 +40,8 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
+(https://github.com/keskijar/Harjoitus1/wiki/Asiakasprofiili-1)
+
 
 
 ## Sidosryhmäkuva (Stakeholder map)
