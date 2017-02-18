@@ -6,7 +6,7 @@
 * [Asiakastarina](https://github.com/keskijar/Harjoitus1/wiki/vaatimusmaarittely#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](https://github.com/keskijar/Harjoitus1/wiki/vaatimusmaarittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
 * [Sidosryhmäkuva](https://github.com/keskijar/Harjoitu1/wiki/vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
-* [Asiakaspolku]()
+* [Asiakaspolku](https://github.com/keskijar/Harjoitus1/wiki/vaatimusmaarittely#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
