@@ -54,7 +54,7 @@ Tarkastettavalle lentäjälle suoritetaan vuosittain tarkastuslento kelpuutuksen
 ## Sidosryhmäkuva (Stakeholder map)
 
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![](https://github.com/keskijar/Harjoitus1.wiki.git)
 
 ## Asiakaspolku (Customer Journey)
 
