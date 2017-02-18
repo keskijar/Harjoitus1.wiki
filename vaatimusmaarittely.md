@@ -45,7 +45,7 @@ Tarkastettavalle lentäjälle suoritetaan vuosittain tarkastuslento kelpuutuksen
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 * [Tarkastettava lentäjä](https://github.com/keskijar/Harjoitus1/wiki/Asiakasprofiili-1)
-* Tarkastuslentäjä
+* [Tarkastuslentäjä](https://github.com/keskijar/Harjoitus1.wiki.git)
 
 
 
