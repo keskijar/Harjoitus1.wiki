@@ -38,7 +38,7 @@ Liikenteen turvallisuusvirasto, ilmailun lupakirjat -yksikkö
 
 ## Asiakastarina
 
-Tarkastettavalle lentäjälle suoritetaan vuosittain tarkastuslento kelpuutuksen voimassaolon jatkamiseksi. Tarkastuslennon jälkeen tarkastuslentäjä kirjoitaa tarkastuslennosta lausunnon. Lausunnon tiedot tulisi siirtyä säköisesti
+Tarkastettavalle lentäjälle suoritetaan vuosittain tarkastuslento kelpuutuksen voimassaolon jatkamiseksi. Tarkastuslennon jälkeen tarkastuslentäjä kirjoitaa tarkastuslennosta lausunnon. Lausunnon tiedot tulisi siirtyä säköisesti lupakirjarekisteriin sekä asiakirjahallintoon.
 
 
 
