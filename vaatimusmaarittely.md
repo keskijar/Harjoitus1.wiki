@@ -24,21 +24,28 @@
 
 ### Palvelukuvaus
 
- 
+Tarkastuslentolausunnon tietojen siirtyminen sähköisesti lupakirjarekisteriin sekä asiakirjahallintoon
 
 ### Vaatimusmäärittelytyön tilaaja
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
+Liikenteen turvallisuusvirasto, ilmailun lupakirjat -yksikkö
+
+
 
 ### Vaatimusmäärittelyn toimittaja
 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+
 
 ## Asiakastarina
+
+Tarkastettavalle lentäjälle suoritetaan vuosittain tarkastuslento kelpuutuksen voimassaolon jatkamiseksi. Tarkastuslennon jälkeen tarkastuslentäjä kirjoitaa tarkastuslennosta lausunnon. Lausunnon tiedot tulisi siirtyä säköisesti
 
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+
+Tarkastettava lentäjä
+Tarkastuslentäjä
 
 (https://github.com/keskijar/Harjoitus1/wiki/Asiakasprofiili-1)
 
