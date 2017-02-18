@@ -53,8 +53,7 @@ Tarkastettavalle lentäjälle suoritetaan vuosittain tarkastuslento kelpuutuksen
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-
-https://github.com/keskijar/Harjoitus1.wiki.git
+https://github.com/keskijar/Harjoitus1/wiki/Sidosryhm%C3%A4kuva2
 
 ## Asiakaspolku (Customer Journey)
 
